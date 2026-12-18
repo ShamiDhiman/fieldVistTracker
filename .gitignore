@@ -1,0 +1,24 @@
+# Xcode user and workspace state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Build products and indexes
+DerivedData/
+build/
+Build/
+*.xcresult
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods and Carthage build output
+Pods/
+Carthage/Build/
+
+# macOS Finder metadata
+.DS_Store
